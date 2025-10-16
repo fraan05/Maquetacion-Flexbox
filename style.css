@@ -1,0 +1,257 @@
+:root {
+  --color-primario: #1d789c;
+  --color-secundario: #8fb6c4;
+  --color-blanco: #ffffff;
+  --color-negro: #000000;
+  --color-fondo: #e6ecef;
+  --color-gris-claro: #d8e7ed;
+  --font-family: Arial, Helvetica, sans-serif;
+  --font-weight-cabeceralogo-h1: bold;
+  --font-weight-menuprincipal-a: bold;
+  --font-weight-article-h1: bold;
+  --font-weight-seccionpie-h1: bold;
+  --font-weight-seccionpie-a: bold;
+  --font-weight-numerodia: bold;
+  --font-size-cabeceralogo-h1: 32px;
+  --font-size-menuprincipal-a: 15px;
+  --font-size-article-h1: 22px;
+  --font-size-article-p: 14px;
+  --font-size-infoadicional-h1: 18px;
+  --font-size-numerodia: 36px;
+  --font-size-nombredia: 12px;
+  --font-size-seccionpie-h1: 16px;
+  --font-size-seccionpie-a: 14px;
+  --color-cabeceralogo-h1: var(--color-blanco);
+  --color-menuprincipal-a: #333333;
+  --color-infoadicional-h1: #000000;
+  --color-numerodia: #ffffff;
+  --color-nombredia: #ffffff;
+  --color-seccionpie-a: #000000;
+  --height-header: auto;
+  --padding-top-main: 20px;
+  --background-color-header: var(--color-primario);
+  --margin-0-centrado: 0 auto;
+  --height-menuprincipal: auto;
+  --padding-menuprincipal: 10px 0;
+  --background-color-menuprincipal: var(--color-secundario);
+  --border-top-menuprincipal: none;
+  --border-bottom-menuprincipal: none;
+  --height-menuprincipal-li: auto;
+  --padding-menuprincipal-li: 5px 15px;
+  --margin-right-menuprincipal-li: 10px;
+  --background-color-menuprincipal-li-hover: var(--color-primario);
+  --background-gradient-main: linear-gradient(#9da5a8, #ffffff);
+  --max-width-container: 1000px;
+  --width-articulosprincipales: 65%;
+  --width-infoadicional: 30%;
+  --padding-top-articulosprincipales: 20px;
+  --background-color-articulosprincipales: var(--color-blanco);
+  --background-color-informacionadicional: var(--color-gris-claro);
+  --padding-infoadicional: 15px;
+  --border-radius-cajas: 10px;
+  --padding-article: 20px;
+  --top-article-time: 0px;
+  --left-article-time: -80px;
+  --width-article-time: 60px;
+  --padding-article-time: 5px 0;
+  --background-color-article-time: var(--color-primario);
+  --box-shadow-article-time: 2px 2px 5px rgba(0, 0, 0, 0.3);
+  --border-radius-article-time: 5px;
+  --margin-bottom-article-h1: 5px;
+  --margin-figure: 10px 0;
+  --padding-figure-img: 5px;
+  --border-figure-img: 1px solid #cccccc;
+  --width-articulosprincipales-img: 100%;
+  --margin-bottom-infoadicional-h1: 10px;
+  --padding-pielogo: 25px 0;
+  --background-color-pielogo: var(--color-primario);
+  --background-color-pielogo-div: var(--color-secundario);
+  --border-radius-pielogo-div: 10px;
+  --width-seccionpie: 30%;
+  --padding-seccionpie: 10px 15px;
+  --font-weight-seccionpie-h1: bold;
+  --margin-top-seccionpie-p: 5px;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+}
+
+#cabeceralogo {
+  height: var(--height-header);
+  padding: var(--padding-menuprincipal);
+  background-color: var(--background-color-header);
+}
+
+#cabeceralogo>div {
+  margin: var(--margin-0-centrado);
+  padding-top: var(--padding-top-main);
+}
+
+#cabeceralogo h1 {
+  font-family: var(--font-family);
+  font-weight: var(--font-weight-cabeceralogo-h1);
+  font-size: var(--font-size-cabeceralogo-h1);
+  color: var(--color-cabeceralogo-h1);
+  text-align: center;
+}
+
+#menuprincipal {
+  height: var(--height-menuprincipal);
+  padding: var(--padding-menuprincipal);
+  background-color: var(--background-color-menuprincipal);
+  border-top: var(--border-top-menuprincipal);
+  border-bottom: var(--border-bottom-menuprincipal);
+  text-align: center;
+}
+
+#menuprincipal>div {
+  margin: var(--margin-0-centrado);
+}
+
+#menuprincipal li {
+  display: inline-block;
+  height: var(--height-menuprincipal-li);
+  padding: var(--padding-menuprincipal-li);
+  margin-right: var(--margin-right-menuprincipal-li);
+}
+
+#menuprincipal li:hover {
+  background-color: var(--background-color-menuprincipal-li-hover);
+}
+
+#menuprincipal a {
+  font-weight: var(--font-weight-menuprincipal-a);
+  font-size: var(--font-size-menuprincipal-a);
+  font-family: var(--font-family);
+  color: var(--color-menuprincipal-a);
+  text-decoration: none;
+}
+
+main {
+  padding: var(--padding-top-main);
+  background: var(--background-gradient-main);
+}
+
+main>div {
+  margin: var(--margin-0-centrado);
+  max-width: var(--max-width-container);
+}
+
+#articulosprincipales {
+  width: var(--width-articulosprincipales);
+  float: left;
+  padding-top: var(--padding-top-articulosprincipales);
+  background-color: var(--background-color-articulosprincipales);
+  border-radius: var(--border-radius-cajas);
+}
+
+#infoadicional {
+  float: right;
+  width: var(--width-infoadicional);
+  padding: var(--padding-infoadicional);
+  background-color: var(--background-color-informacionadicional);
+  border-radius: var(--border-radius-cajas);
+}
+
+#infoadicional h1 {
+  font-weight: var(--font-weight-article-h1);
+  font-size: var(--font-size-infoadicional-h1);
+  font-family: var(--font-family);
+  color: var(--color-infoadicional-h1);
+  margin-bottom: var(--margin-bottom-infoadicional-h1);
+}
+
+.recuperar {
+  clear: both;
+}
+
+article {
+  position: relative;
+  padding: var(--padding-article);
+}
+
+article time {
+  display: block;
+  position: absolute;
+  top: var(--top-article-time);
+  left: var(--left-article-time);
+  width: var(--width-article-time);
+  padding: var(--padding-article-time);
+  background-color: var(--background-color-article-time);
+  box-shadow: var(--box-shadow-article-time);
+  border-radius: var(--border-radius-article-time);
+}
+
+.numerodia {
+  font-weight: var(--font-weight-numerodia);
+  font-size: var(--font-size-numerodia);
+  font-family: var(--font-family);
+  color: var(--color-numerodia);
+  text-align: center;
+}
+
+.nombredia {
+  font-size: var(--font-size-nombredia);
+  font-family: var(--font-family);
+  color: var(--color-nombredia);
+  text-align: center;
+}
+
+article h1 {
+  margin-bottom: var(--margin-bottom-article-h1);
+  font-weight: var(--font-weight-article-h1);
+  font-size: var(--font-size-article-h1);
+  font-family: var(--font-family);
+}
+
+article p {
+  font-size: var(--font-size-article-p);
+  font-family: var(--font-family);
+}
+
+figure {
+  margin: var(--margin-figure);
+}
+
+figure img {
+  padding: var(--padding-figure-img);
+  border: var(--border-figure-img);
+  width: var(--width-articulosprincipales-img);
+}
+
+#pielogo {
+  padding: var(--padding-pielogo);
+  background-color: var(--background-color-pielogo);
+}
+
+#pielogo>div {
+  max-width: var(--max-width-container);
+  margin: var(--margin-0-centrado);
+  background-color: var(--background-color-pielogo-div);
+  border-radius: var(--border-radius-pielogo-div);
+  display: flex;
+  justify-content: space-between;
+}
+
+.seccionpie {
+  width: var(--width-seccionpie);
+  padding: var(--padding-seccionpie);
+}
+
+.seccionpie h1 {
+  font-weight: var(--font-weight-seccionpie-h1);
+  font-size: var(--font-size-seccionpie-h1);
+}
+
+.seccionpie p {
+  margin-top: var(--margin-top-seccionpie-p);
+}
+
+.seccionpie a {
+  font-weight: var(--font-weight-seccionpie-a);
+  font-size: var(--font-size-seccionpie-a);
+  color: var(--color-seccionpie-a);
+  text-decoration: none;
+}
